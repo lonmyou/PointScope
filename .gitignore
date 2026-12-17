@@ -1,0 +1,29 @@
+# Build outputs
+build/
+build-*/
+cmake-build-*/
+install/
+dist/
+*.deb
+*.AppImage
+*.tar.gz
+
+# Local dependency prefixes and caches
+third_party/install/
+third_party/src/
+third_party/build/
+.cache/
+.aqt/
+
+# User/tool state
+.vscode/
+.idea/
+*.user
+*.autosave
+
+# Generated test artifacts
+tests/artifacts/
+__pycache__/
+*.pyc
+
+aqtinstall.log

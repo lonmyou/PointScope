@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/theme">
+    <file>dark.qss</file>
+    <file>light.qss</file>
+    <file>chevron-down.svg</file>
+    <file>chevron-up.svg</file>
+    <file>check.svg</file>
+  </qresource>
+</RCC>

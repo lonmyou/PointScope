@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=PCViewer
+Name[zh_CN]=PCViewer 点云查看器
+GenericName=Point Cloud Viewer
+Comment=Lightweight point cloud visualization and processing
+Comment[zh_CN]=轻量级点云可视化与处理程序
+Exec=/opt/pcviewer/bin/PCViewer %F
+TryExec=/opt/pcviewer/bin/PCViewer
+Icon=pcviewer
+Terminal=false
+Categories=Graphics;Science;Engineering;
+MimeType=application/x-pcd;application/x-ply;application/vnd.las;application/vnd.laz;
+StartupNotify=true

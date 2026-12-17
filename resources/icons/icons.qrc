@@ -1,0 +1,17 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>open.svg</file>
+    <file>export.svg</file>
+    <file>undo.svg</file>
+    <file>redo.svg</file>
+    <file>theme.svg</file>
+    <file>reset.svg</file>
+    <file>visible.svg</file>
+    <file>hidden.svg</file>
+    <file>delete.svg</file>
+    <file>copy.svg</file>
+    <file>fit.svg</file>
+    <file>add.svg</file>
+    <file>rename.svg</file>
+  </qresource>
+</RCC>
